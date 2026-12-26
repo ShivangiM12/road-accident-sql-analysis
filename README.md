@@ -32,7 +32,7 @@ Normalized across 6 tables linked by `Accident_Index`:
 
 ## Related Project
 
-- **[RAD_Insights_PowerBi](https://github.com/ShivangiM12/RAD_Insights_PowerBi)** — Companion Power BI dashboard (`RAD.pbix`).
+- **[road-accident-powerbi-dashboard](https://github.com/ShivangiM12/road-accident-powerbi-dashboard)** — Companion Power BI dashboard (`RAD.pbix`).
 
 ## Author
 
